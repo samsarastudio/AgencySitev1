@@ -61,8 +61,8 @@ export const studies: Study[] = [
       "Personalized portraits, from camera capture to a finished physical print.",
     categories: ["AI", "Photo"],
     status: "Experience design · Final software scope",
-    image: "/images/booth-editorial.svg",
-    alt: "Editorial illustration of an InMoment booth, guest, printed portrait and digital copy",
+    image: "/images/booth-editorial-perspective.webp",
+    alt: "Three-quarter editorial illustration of a guest facing an InMoment booth and separate print station",
     brief:
       "Give guests a chance to become part of the event’s visual world, then send them home with their own portrait in print and by email.",
     challenge:

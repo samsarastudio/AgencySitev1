@@ -47,8 +47,8 @@ export default async function Home() {
         </div>
         <div className="hero-visual hero-illustration">
           <Image
-            src="/images/booth-editorial.svg"
-            alt="Illustration of a guest posing at an InMoment booth, with their matching printed portrait and digital photo"
+            src="/images/booth-editorial-perspective.webp"
+            alt="Three-quarter illustration of a guest facing an InMoment camera kiosk with a separate portrait print station"
             fill
             loading="eager"
             fetchPriority="high"

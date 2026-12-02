@@ -39,7 +39,7 @@ export const articles: Article[] = [
       "The creative treatment is only one part of the experience. Plan the guest journey, consent, generation and delivery together.",
     category: "Experiential AI",
     tags: ["AI", "portraits", "planning"],
-    image: "/images/booth-editorial.svg",
+    image: "/images/booth-editorial-perspective.webp",
     imageAlt: "Unbranded racing portrait experience concept",
     imageCaption: "Concept visualization",
     sections: [
