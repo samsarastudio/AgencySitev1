@@ -17,6 +17,7 @@ export const publicRoutes = [
   "/stickers",
   "/faq",
   "/privacy",
+  "/terms", "/refunds", "/cookies", "/business", "/deletion",
   "/disclaimer",
   ...editorialPages.map((p) => "/" + p.slug),
   ...localPages.map((p) => "/" + p.slug),

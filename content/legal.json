@@ -1,7 +1,7 @@
 {
   "privacy": {
     "title": "Privacy Policy",
-    "updated": "2026-09-25",
+    "updated": "2026-12-02",
     "sections": [
       {
         "heading": "1. Who we are",
@@ -41,7 +41,7 @@
       },
       {
         "heading": "10. Changes to this policy",
-        "body": "We may update this Privacy Policy from time to time. The “Last updated” date at the top will change when we do. Continued use of the site after updates constitutes acceptance of the revised policy."
+        "body": "We may update this Privacy Policy and its last-updated date. Where a change introduces a new purpose requiring consent, we will request that consent. Continued browsing alone is not agreement to optional data uses."
       },
       {
         "heading": "11. Contact",
@@ -96,6 +96,84 @@
       {
         "heading": "11. Contact",
         "body": "Questions about this Disclaimer? Contact hello@inmomentservices.com. See also our Privacy Policy."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of use",
+    "sections": [
+      {
+        "heading": "Using InMoment photo services",
+        "body": "Use these services only for lawful photo sharing and delivery. Upload only material you have permission to share, including permission relating to people depicted and any required parent or guardian permission. Do not bypass access controls, impersonate others, or upload harmful or infringing material."
+      },
+      {
+        "heading": "Your photographs",
+        "body": "Uploading does not transfer ownership of your photographs. The service needs permission to store, process and display them according to the event and gallery settings. Separate permission is needed for unrelated promotional use. Respect the photographer’s copyright and any licence that accompanies delivered images."
+      },
+      {
+        "heading": "Access and availability",
+        "body": "Hosts may moderate photos, restrict access or close an event. Download any files you wish to keep before the announced expiry. Contact the host or hello@inmomentservices.com about incorrect access, removal or delivery issues."
+      },
+      {
+        "heading": "Bookings and purchases",
+        "body": "There is no payment checkout on these sites. Event bookings, print purchases and other paid services are subject to the written quote or agreement provided for that purchase. Nothing on this page removes rights available under applicable law."
+      }
+    ],
+    "updated": "2026-12-02"
+  },
+  "refunds": {
+    "title": "Purchases, cancellations and refunds",
+    "sections": [
+      {
+        "heading": "No website checkout",
+        "body": "These sites do not collect payment or sell a subscription through an online checkout. Using the gallery does not create a paid order."
+      },
+      {
+        "heading": "Separate bookings or physical purchases",
+        "body": "For an event booking or physical purchase arranged separately, consult the written quote, receipt or agreement for its price, taxes, cancellation and refund terms. No blanket “no refunds” rule is imposed here. Contact hello@inmomentservices.com with your booking or purchase reference for help. Applicable consumer rights remain unaffected."
+      }
+    ],
+    "updated": "2026-12-02"
+  },
+  "business": {
+    "title": "Business details",
+    "sections": [
+      {
+        "heading": "Inmomentservices",
+        "body": "Ontario, Canada. Public privacy and support contact: hello@inmomentservices.com. Website: https://inmomentservices.com. For legal entity, mailing or booking details required for your transaction, contact us before entering an agreement."
+      }
+    ],
+    "updated": "2026-12-02"
+  },
+  "deletion": {
+    "title": "Request access, correction or deletion",
+    "sections": [
+      {
+        "heading": "Contact the privacy team",
+        "body": "Send a request to hello@inmomentservices.com. Identify the service, event or collection link and what you want accessed, corrected or removed. If acting for a child or another person, explain your authority. Do not include passwords, download tokens or identity documents in the initial email."
+      },
+      {
+        "heading": "What happens next",
+        "body": "This is a request route, not an automatic erase button. We will need to locate the records and verify the requester’s authority before taking action. Tell us if a photograph is exposing a child or causing immediate harm so access can be reviewed promptly. Ask for confirmation of the outcome and any retention exceptions."
+      }
+    ],
+    "updated": "2026-12-02"
+  },
+  "cookies": {
+    "title": "Cookie Policy",
+    "updated": "2026-12-02",
+    "sections": [
+      {
+        "heading": "Essential storage",
+        "body": "Essential browser storage remembers privacy preferences and supports access and security where required."
+      },
+      {
+        "heading": "Optional analytics",
+        "body": "Optional analytics are off unless you select Allow analytics. They may record page paths, campaign parameters and interaction names, not form contents. You can reject analytics or withdraw permission at any time using Cookie preferences in the footer. Choosing Essential only does not prevent using the website."
+      },
+      {
+        "heading": "Other InMoment services",
+        "body": "Gallery, Live and photo delivery services have their own privacy and cookie information. Their optional external-video preference is separate from this website’s analytics choice."
       }
     ]
   }

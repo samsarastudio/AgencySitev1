@@ -7,6 +7,7 @@ export function Analytics() {
   const [open, setOpen] = useState(false);
   const first = useRef<HTMLButtonElement>(null);
   useEffect(() => {
+    try { if (!localStorage.getItem("inmoment-analytics")) setOpen(true); } catch { setOpen(true); }
     const trigger = document.getElementById("privacy-preferences-trigger");
     const show = () => setOpen(true);
     trigger?.addEventListener("click", show);

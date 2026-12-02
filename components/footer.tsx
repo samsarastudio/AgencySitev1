@@ -48,6 +48,11 @@ export function Footer() {
         <div>
           <Link href="/privacy">Privacy</Link>
           <Link href="/disclaimer">Disclaimer</Link>
+          <Link href="/terms">Terms</Link>
+          <Link href="/refunds">Purchases & refunds</Link>
+          <Link href="/cookies">Cookies</Link>
+          <Link href="/business">Business details</Link>
+          <Link href="/deletion">Request data deletion</Link>
           <button type="button" id="privacy-preferences-trigger">
             Cookie preferences
           </button>

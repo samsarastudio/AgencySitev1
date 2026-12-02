@@ -14,6 +14,7 @@ import {
 import { Gallery } from "@/components/gallery";
 import { meta, JsonLd, origin } from "@/lib/seo";
 const extra = [
+  ...["terms", "refunds", "cookies", "business", "deletion"].map(slug => ({ slug, title: legal[slug as keyof typeof legal].title, description: "InMoment business and privacy information." })),
   {
     slug: "packages",
     title: "Event packages",
@@ -151,14 +152,15 @@ export default async function Page({
         {schema}
       </>
     );
-  if (slug === "privacy" || slug === "disclaimer") {
-    const l = legal[slug];
+  if (Object.prototype.hasOwnProperty.call(legal, slug)) {
+    const l = legal[slug as keyof typeof legal];
     return (
       <>
         {crumbs}
         <PageHero label="INFORMATION" title={l.title} />
         <article className="wrap legal-content">
           <p>Last updated: {l.updated}</p>
+          <p><a href="mailto:hello@inmomentservices.com">Contact privacy and support</a></p>
           {l.sections.map((s) => (
             <section key={s.heading}>
               <h2>{s.heading}</h2>
