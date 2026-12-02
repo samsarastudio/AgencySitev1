@@ -128,9 +128,9 @@ export async function POST(req: NextRequest) {
         tags: input.tags,
         author: input.author,
         metaDescription: input.metaDescription ?? current?.metaDescription,
-        image: current?.image || "/images/booth-editorial-perspective.webp",
+        image: current?.image || "/images/booth-editorial-branded.webp",
         imageAlt: current?.imageAlt || "InMoment branded photo kiosk concept",
-        imageCaption: current?.imageCaption || "Concept visualization",
+        imageCaption: current?.imageCaption || "",
       };
       try {
         const saved = await savePost(post, current?.revision ?? null);

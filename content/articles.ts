@@ -39,9 +39,9 @@ export const articles: Article[] = [
       "The creative treatment is only one part of the experience. Plan the guest journey, consent, generation and delivery together.",
     category: "Experiential AI",
     tags: ["AI", "portraits", "planning"],
-    image: "/images/booth-editorial-perspective.webp",
+    image: "/images/booth-editorial-branded.webp",
     imageAlt: "Unbranded racing portrait experience concept",
-    imageCaption: "Concept visualization",
+    imageCaption: "",
     sections: [
       {
         heading: "Begin with the output",
@@ -82,7 +82,7 @@ export const articles: Article[] = [
     tags: ["throughput", "kiosks", "planning"],
     image: "/images/gesture-editorial.svg",
     imageAlt: "Gesture game concept in an event space",
-    imageCaption: "Concept visualization",
+    imageCaption: "",
     sections: [
       {
         heading: "Map the complete guest journey",
@@ -367,9 +367,9 @@ export const articles: Article[] = [
       "Make connectivity, recovery and delivery explicit in the technical brief.",
     category: "Production",
     tags: ["networks", "kiosks", "reliability"],
-    image: "/images/mirror-editorial.svg",
+    image: "/images/mirror-editorial-perspective.webp",
     imageAlt: "Live display environment concept",
-    imageCaption: "Concept visualization",
+    imageCaption: "",
     sections: [
       {
         heading: "List what needs a connection",
@@ -404,7 +404,7 @@ export const articles: Article[] = [
     tags: ["prototyping", "sensors", "interaction"],
     image: "/images/gesture-editorial.svg",
     imageAlt: "Gesture-controlled game concept",
-    imageCaption: "Concept visualization",
+    imageCaption: "",
     sections: [
       {
         heading: "Name the uncertainty",

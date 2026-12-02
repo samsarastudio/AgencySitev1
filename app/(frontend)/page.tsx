@@ -7,7 +7,7 @@ import { Signal } from "@/components/signal";
 import { publishedStudies } from "@/content/work";
 import { meta } from "@/lib/seo";
 export const metadata = meta(
-  "AI photobooths. Unforgettable photo experiences.",
+  "Can this even be done? Your technical experience partner.",
   "AI photobooths, custom photo experiences, connected event journeys and interactive technology for brands, agencies and event producers.",
   "/",
 );
@@ -19,26 +19,20 @@ export default async function Home() {
       <section className="home-hero wrap">
         <div className="hero-topline">
           <p className="eyebrow">
-            AI PHOTOBOOTHS / PHOTO EXPERIENCES / EVENT TECHNOLOGY
+            THE HARD PART IS OUR KIND OF PART.
           </p>
-          <span className="hero-note">A new way to picture the moment.</span>
+          <span className="hero-note">Ideas. Software. Hardware. Experience.</span>
         </div>
         <h1>
-          Put your guests
-          <br />
-          in the <em>picture</em>
-          <span className="orange">.</span>
+          Can this even<br />be <em>done?</em>
         </h1>
         <div className="hero-bottom">
           <p>
-            We build AI photobooths and photo experiences that give people a
-            reason to join in.
-            <br className="desktop-break" /> From the first pose to the photo
-            they take home.
+            That’s a good place to start. Tell us the idea, even if you haven’t worked out how it would run. We’ll help you test the tricky parts and find a practical way to build it.
           </p>
           <div className="button-row">
             <Button href="/contact" event="start_project">
-              Start a project
+              Tell us your idea
             </Button>
             <Link className="text-link" href="#selected-work">
               Explore the work <span aria-hidden="true">↓</span>
@@ -47,7 +41,7 @@ export default async function Home() {
         </div>
         <div className="hero-visual hero-illustration">
           <Image
-            src="/images/booth-editorial-perspective.webp"
+            src="/images/booth-editorial-branded.webp"
             alt="Three-quarter illustration of a guest facing an InMoment camera kiosk with a separate portrait print station"
             fill
             loading="eager"
@@ -85,7 +79,7 @@ export default async function Home() {
           link="View all experiences"
         />
         <p className="section-intro">
-          A guest becomes a racing driver. Individual selfies become one shared
+          From custom photo experiences to interactive installations, we connect software and hardware around your idea. Individual selfies become one shared
           picture. A screen opens onto another world. Here’s how those ideas
           come together.
         </p>
@@ -177,24 +171,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
-      <section className="hard-brief wrap section">
-        <p className="eyebrow">THE HARD PART IS OUR KIND OF PART.</p>
-        <h2>
-          “Can this
-          <br />
-          even be <em>done?</em>”
-        </h2>
-        <div>
-          <p>
-            That’s a good place to start. Tell us the idea, even if you haven’t
-            worked out how it would run. We’ll help you test the tricky parts
-            and find a practical way to build it.
-          </p>
-          <Button href="/for-agencies" secondary>
-            Meet your technical partner
-          </Button>
-        </div>
-      </section>
+      
       <section className="section wrap">
         <SectionHead
           label="03 / HOW WE GET THERE"

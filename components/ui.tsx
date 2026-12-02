@@ -82,9 +82,7 @@ export function StudyMedia({
           </div>
         </div>
       )}
-      <span className="media-caption">
-        {study.image ? "Concept visualization" : "Experience flow"}
-      </span>
+      {!study.image && <span className="media-caption">Experience flow</span>}
     </div>
   );
 }

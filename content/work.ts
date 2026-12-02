@@ -26,7 +26,7 @@ export const studies: Study[] = [
       "A standing guest, a live reflection, and five environments to step into.",
     categories: ["Interactive", "Spatial"],
     status: "Experience design · Proposed scope",
-    image: "/images/mirror-editorial.svg",
+    image: "/images/mirror-editorial-perspective.webp",
     alt: "Editorial illustration of a guest appearing in a leafy landscape on a large display",
     brief:
       "Let a guest step in front of a screen and see themselves somewhere unexpected, with five different worlds to discover.",
@@ -61,7 +61,7 @@ export const studies: Study[] = [
       "Personalized portraits, from camera capture to a finished physical print.",
     categories: ["AI", "Photo"],
     status: "Experience design · Final software scope",
-    image: "/images/booth-editorial-perspective.webp",
+    image: "/images/booth-editorial-branded.webp",
     alt: "Three-quarter editorial illustration of a guest facing an InMoment booth and separate print station",
     brief:
       "Give guests a chance to become part of the event’s visual world, then send them home with their own portrait in print and by email.",
@@ -133,7 +133,7 @@ export const studies: Study[] = [
   },
   {
     slug: "live-photo-mosaic",
-    image: "/images/mosaic-editorial.svg",
+    image: "/images/mosaic-editorial-perspective.webp",
     alt: "Editorial illustration of phone portraits joining a shared photo mosaic display",
     title: "Individual faces. One shared picture.",
     eyebrow: "Live photo mosaic",
