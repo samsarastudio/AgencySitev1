@@ -26,8 +26,8 @@ export const studies: Study[] = [
       "A standing guest, a live reflection, and five environments to step into.",
     categories: ["Interactive", "Spatial"],
     status: "Experience design · Proposed scope",
-    image: "/images/ar-environment-concept-v2.webp",
-    alt: "Concept visualization of a standing guest composited into a tropical scene on a large display",
+    image: "/images/mirror-editorial.svg",
+    alt: "Editorial illustration of a guest appearing in a leafy landscape on a large display",
     brief:
       "Let a guest step in front of a screen and see themselves somewhere unexpected, with five different worlds to discover.",
     challenge:
@@ -61,8 +61,8 @@ export const studies: Study[] = [
       "Personalized portraits, from camera capture to a finished physical print.",
     categories: ["AI", "Photo"],
     status: "Experience design · Final software scope",
-    image: "/images/ai-portrait-kiosk.webp",
-    alt: "Custom InMoment AI photobooth kiosk with an integrated camera and guest screen beside a separate photo printer",
+    image: "/images/booth-editorial.svg",
+    alt: "Editorial illustration of an InMoment booth, guest, printed portrait and digital copy",
     brief:
       "Give guests a chance to become part of the event’s visual world, then send them home with their own portrait in print and by email.",
     challenge:
@@ -100,8 +100,8 @@ export const studies: Study[] = [
       "A basketball shooting motion becomes the controller for a rhythm challenge.",
     categories: ["Interactive", "Event Technology"],
     status: "Experience design · Proposed scope",
-    image: "/images/gesture-basketball-concept-v2.webp",
-    alt: "Concept visualization of an empty-handed player making a shooting gesture toward three virtual basketball lanes",
+    image: "/images/gesture-editorial.svg",
+    alt: "Editorial illustration of an empty-handed player using gestures to control three virtual basketball lanes",
     brief:
       "Turn a familiar shooting motion into a game: follow the beat, aim at a virtual hoop and see how many points you can earn.",
     challenge:
@@ -133,8 +133,8 @@ export const studies: Study[] = [
   },
   {
     slug: "live-photo-mosaic",
-    image: "/images/photo-mosaic-concept.webp",
-    alt: "InMoment photo mosaic display with a grid of guest photos and a nearby mobile selfie station, concept visualization",
+    image: "/images/mosaic-editorial.svg",
+    alt: "Editorial illustration of phone portraits joining a shared photo mosaic display",
     title: "Individual faces. One shared picture.",
     eyebrow: "Live photo mosaic",
     summary: "Mobile selfies become a growing, shared event display.",
@@ -167,8 +167,8 @@ export const studies: Study[] = [
   },
   {
     slug: "spatial-selfie-experience",
-    image: "/images/spatial-selfie-concept.webp",
-    alt: "Custom InMoment capture kiosk beside a separate framed spatial portrait display, concept visualization",
+    image: "/images/spatial-editorial.svg",
+    alt: "Editorial illustration of a mobile portrait and a layered spatial display",
     title: "A selfie with another dimension.",
     eyebrow: "Spatial selfie experience",
     summary:
@@ -211,3 +211,4 @@ const order = [
 export const publishedStudies = studies
   .filter((s) => s.visibility === "published")
   .sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
+

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" fill="none"><title>A portrait with another dimension</title><defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#D9D3C6" stroke-width="1"/></pattern>
+    <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0V14" stroke="#373A34" stroke-width="3"/></pattern>
+    <symbol id="portrait" viewBox="0 0 240 300">
+      <path fill="#BAC7B4" d="M0 0h240v300H0z"/>
+      <circle cx="191" cy="54" r="71" fill="#F7D36C"/>
+      <path d="M0 216 80 143l67 56 93-90v191H0Z" fill="#8EA488"/>
+      <path d="M34 300c0-75 32-113 86-113s88 38 88 113" fill="#FA693F"/>
+      <path d="M95 178v35q25 28 50 0v-35" fill="#AC6749"/>
+      <path d="M68 105q-5-72 55-72 63 0 55 78l-12 73H78Z" fill="#292E28"/>
+      <path d="M81 102q20-6 36-35 21 30 48 35v39q-2 49-42 49-40 0-42-49Z" fill="#D99A75"/>
+      <path d="M98 121h9m34 0h9" stroke="#292E28" stroke-width="4" stroke-linecap="round"/>
+      <path d="m122 125-4 19h8m-19 12q15 15 30 0" stroke="#884E36" stroke-width="3" stroke-linecap="round"/>
+      <path d="m64 256 30-32m82 32-30-32" stroke="#C6472B" stroke-width="3"/>
+    </symbol>
+  </defs><path fill="#EEEADD" d="M0 0h1440v960H0z"/><path fill="url(#grid)" d="M0 0h1440v960H0z"/><circle cx="750" cy="460" r="350" fill="#E1DDCF"/><path d="m520 245 105-85h610v505l-105 100H520Z" fill="#BAC7B4" stroke="#28312A" stroke-width="3"/><path d="m520 245 105-85m505 85 105-85m-105 605 105-100" stroke="#28312A" stroke-width="3"/><path d="M550 275h550v460H550Z" fill="#F7D36C"/><use href="#portrait" x="690" y="340" width="240" height="300"/><path d="M590 310h470v390H590Z" fill="none" stroke="#FFFDF5" stroke-width="3"/><path d="M520 245h610v520H520Z" fill="none" stroke="#28312A" stroke-width="20"/><g transform="translate(215 445) rotate(-9)"><rect width="170" height="310" rx="25" fill="#28312A"/><use href="#portrait" x="10" y="35" width="150" height="188"/><path d="M66 18h38" stroke="#EEEADD" stroke-width="4" stroke-linecap="round"/><circle cx="85" cy="264" r="20" fill="#FA693F"/></g><text x="550" y="850" fill="#4C574A" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">A PORTRAIT WITH A NEW PERSPECTIVE.</text></svg>

@@ -45,10 +45,10 @@ export default async function Home() {
             </Link>
           </div>
         </div>
-        <div className="hero-visual">
+        <div className="hero-visual hero-illustration">
           <Image
-            src="/images/ai-portrait-kiosk.webp"
-            alt="AI photobooth concept with a custom InMoment kiosk, integrated camera and touchscreen, and a separate photo printer"
+            src="/images/booth-editorial.svg"
+            alt="Illustration of a guest posing at an InMoment booth, with their matching printed portrait and digital photo"
             fill
             loading="eager"
             fetchPriority="high"
@@ -70,7 +70,7 @@ export default async function Home() {
             <Arrow />
           </Link>
           <span className="media-caption">
-            AI photobooth / Concept visualization
+            The InMoment photo experience
           </span>
         </div>
       </section>

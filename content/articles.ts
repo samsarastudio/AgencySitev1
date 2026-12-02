@@ -39,7 +39,7 @@ export const articles: Article[] = [
       "The creative treatment is only one part of the experience. Plan the guest journey, consent, generation and delivery together.",
     category: "Experiential AI",
     tags: ["AI", "portraits", "planning"],
-    image: "/images/ai-portrait-kiosk.webp",
+    image: "/images/booth-editorial.svg",
     imageAlt: "Unbranded racing portrait experience concept",
     imageCaption: "Concept visualization",
     sections: [
@@ -80,7 +80,7 @@ export const articles: Article[] = [
       "Look at the whole interaction when planning how guests move through an activation.",
     category: "Production",
     tags: ["throughput", "kiosks", "planning"],
-    image: "/images/gesture-basketball-concept-v2.webp",
+    image: "/images/gesture-editorial.svg",
     imageAlt: "Gesture game concept in an event space",
     imageCaption: "Concept visualization",
     sections: [
@@ -367,7 +367,7 @@ export const articles: Article[] = [
       "Make connectivity, recovery and delivery explicit in the technical brief.",
     category: "Production",
     tags: ["networks", "kiosks", "reliability"],
-    image: "/images/ar-environment-concept-v2.webp",
+    image: "/images/mirror-editorial.svg",
     imageAlt: "Live display environment concept",
     imageCaption: "Concept visualization",
     sections: [
@@ -402,7 +402,7 @@ export const articles: Article[] = [
       "Use the first build to answer the technical question that could change the whole idea.",
     category: "Interactive Technology",
     tags: ["prototyping", "sensors", "interaction"],
-    image: "/images/gesture-basketball-concept-v2.webp",
+    image: "/images/gesture-editorial.svg",
     imageAlt: "Gesture-controlled game concept",
     imageCaption: "Concept visualization",
     sections: [

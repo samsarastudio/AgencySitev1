@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" fill="none">
+  <title>From a moment to a keepsake</title>
+  <desc>An editorial illustration of a guest at an InMoment photo booth, with a matching printed portrait and digital copy. Warm paper, orange and charcoal shapes.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#D9D3C6" stroke-width="1"/></pattern>
+    <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0V14" stroke="#373A34" stroke-width="3"/></pattern>
+    <symbol id="portrait" viewBox="0 0 240 300">
+      <path fill="#BAC7B4" d="M0 0h240v300H0z"/>
+      <circle cx="191" cy="54" r="71" fill="#F7D36C"/>
+      <path d="M0 216 80 143l67 56 93-90v191H0Z" fill="#8EA488"/>
+      <path d="M34 300c0-75 32-113 86-113s88 38 88 113" fill="#FA693F"/>
+      <path d="M95 178v35q25 28 50 0v-35" fill="#AC6749"/>
+      <path d="M68 105q-5-72 55-72 63 0 55 78l-12 73H78Z" fill="#292E28"/>
+      <path d="M81 102q20-6 36-35 21 30 48 35v39q-2 49-42 49-40 0-42-49Z" fill="#D99A75"/>
+      <path d="M98 121h9m34 0h9" stroke="#292E28" stroke-width="4" stroke-linecap="round"/>
+      <path d="m122 125-4 19h8m-19 12q15 15 30 0" stroke="#884E36" stroke-width="3" stroke-linecap="round"/>
+      <path d="m64 256 30-32m82 32-30-32" stroke="#C6472B" stroke-width="3"/>
+    </symbol>
+  </defs>
+  <path fill="#EEEADD" d="M0 0h1440v960H0z"/>
+  <path fill="url(#grid)" d="M0 0h1440v960H0z"/>
+  <circle cx="770" cy="469" r="336" fill="#E1DDCF"/>
+  <path d="M70 805h1294" stroke="#393D34" stroke-width="2"/>
+  <ellipse cx="729" cy="813" rx="180" ry="22" fill="#D0CBBB"/>
+  <ellipse cx="385" cy="813" rx="136" ry="19" fill="#D0CBBB"/>
+  <!-- A dimensional booth, drawn with flat print colours. -->
+  <path d="m642 203 51-30h165v597l-51 30H642Z" fill="#464B40" stroke="#272C26" stroke-width="3"/>
+  <path d="M642 203h165v597H642Z" fill="#242B26"/>
+  <path d="m807 203 51-30v597l-51 30Z" fill="url(#stripes)"/>
+  <text x="724" y="244" text-anchor="middle" fill="#EEEADD" font-family="Georgia,serif" font-size="21" letter-spacing="2">inmoment</text>
+  <circle cx="724" cy="302" r="31" stroke="#F7D36C" stroke-width="5"/>
+  <circle cx="724" cy="302" r="20" fill="#111A18" stroke="#697166" stroke-width="2"/>
+  <circle cx="730" cy="296" r="6" fill="#A1B9AC"/>
+  <rect x="660" y="360" width="129" height="194" rx="8" fill="#131B17" stroke="#72796C"/>
+  <use href="#portrait" x="667" y="368" width="115" height="144"/>
+  <circle cx="724" cy="532" r="13" fill="#FA693F"/>
+  <path d="m642 672 165-96v76l-165 96Z" fill="#FA693F"/>
+  <path d="m642 761 165-96v135H642Z" fill="#E45C36"/>
+  <path d="M620 800h214l24 16H596Z" fill="#242B26"/>
+  <!-- Guest: expressive, deliberately illustrated rather than photoreal. -->
+  <path d="m346 572-8 218h42l39-192 22 192h43l-3-218Z" fill="#303D36"/>
+  <path d="m338 784-17 21v11h64v-32m53 0v32h70v-11l-28-21" fill="#202922"/>
+  <path d="M323 419q16-38 64-38 62 0 82 43l21 153q-91 33-165 0Z" fill="#FA693F"/>
+  <path d="m379 359-3 34q19 23 41 0l-4-42" fill="#B37450"/>
+  <path d="M352 314q-11-65 44-66 58 0 45 78l-8 39-79-9Z" fill="#28312A"/>
+  <path d="M364 305q23 1 44-29 11 22 29 30v35q0 39-35 39-33-2-36-40Z" fill="#D99A75"/>
+  <path d="M413 326h7m-3 24q-9 8-19 0" stroke="#6A412E" stroke-width="3" stroke-linecap="round"/>
+  <path d="m451 431 61 49 45-62 22 15-46 87q-13 20-34 6l-64-45" fill="#FA693F" stroke="#C94E30" stroke-width="3"/>
+  <path d="m557 420-5-19-12-15q-4-7 2-9 3-1 7 4l6 7-1-29q0-8 5-8 5 0 5 7l2 23 2-32q1-7 6-6 4 1 4 7l-1 31 4-26q1-6 6-5 4 1 3 7l-3 29 5-18q2-6 6-4 4 2 2 8l-8 31-13 21Z" fill="#D99A75"/>
+  <path d="m331 432-23 101 42 67 20-13-27-62 23-66" fill="#FA693F" stroke="#C94E30" stroke-width="3"/>
+  <path d="m350 600 9 19q3 6 7 5 3 0 3-4 4 4 7 1 2-2 0-7l-5-12 6 5q4 3 6-1 1-3-3-7l-10-12Z" fill="#D99A75"/>
+  <!-- The same moment travels to print and phone. -->
+  <path d="M900 338h151q40 0 40 40v30" stroke="#7C8577" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="m1083 396 8 12 8-12" stroke="#7C8577" stroke-width="2"/>
+  <g transform="translate(969 428) rotate(-8)">
+    <path d="M10 12h233v311H10Z" fill="#C7C2B3"/>
+    <path d="M0 0h233v311H0Z" fill="#FFFDF5" stroke="#343E32" stroke-width="2"/>
+    <use href="#portrait" x="12" y="12" width="209" height="261"/>
+    <text x="116" y="296" text-anchor="middle" fill="#333D32" font-family="Georgia,serif" font-size="15" font-style="italic">A moment, made yours.</text>
+  </g>
+  <g transform="translate(1195 597) rotate(9)">
+    <rect width="113" height="196" rx="17" fill="#263129" stroke="#EEEADD" stroke-width="3"/>
+    <use href="#portrait" x="7" y="24" width="99" height="124"/>
+    <path d="M44 13h25" stroke="#A6B19F" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="56" cy="171" r="10" stroke="#EEEADD"/>
+    <path d="M56 165v12m-4-5 4 5 4-5" stroke="#EEEADD"/>
+  </g>
+  <g stroke="#F0643D" stroke-width="3" stroke-linecap="round">
+    <path d="m576 303 16 9m-9-41 12 14m10-32 4 19M919 464l-18 7m18 11-14 9"/>
+  </g>
+  <g fill="#4C574A" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">
+    <text x="337" y="864">01 / STRIKE A POSE</text>
+    <text x="644" y="864">02 / MAKE IT YOURS</text>
+    <text x="1015" y="864">03 / TAKE IT HOME</text>
+  </g>
+  <path d="M1250 146v40m-20-20h40m-34-14 28 28m0-28-28 28" stroke="#E76A40" stroke-width="2"/>
+</svg>

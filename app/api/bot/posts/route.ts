@@ -128,7 +128,7 @@ export async function POST(req: NextRequest) {
         tags: input.tags,
         author: input.author,
         metaDescription: input.metaDescription ?? current?.metaDescription,
-        image: current?.image || "/images/ai-portrait-kiosk.webp",
+        image: current?.image || "/images/booth-editorial.svg",
         imageAlt: current?.imageAlt || "InMoment branded photo kiosk concept",
         imageCaption: current?.imageCaption || "Concept visualization",
       };

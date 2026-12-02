@@ -715,6 +715,16 @@ img {
   color: var(--muted);
   font-size: 0.85rem;
 }
+.hero-illustration:after {
+  display: none;
+}
+.hero-illustration .visual-title,
+.hero-illustration .visual-title p {
+  color: #242b26;
+}
+.hero-illustration img {
+  object-fit: contain;
+}
 .case-hero .study-media {
   aspect-ratio: 2.1;
 }
