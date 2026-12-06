@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import "./assistant.css";
+import AssistantUsage from "./AssistantUsage";
 type Profile = {
   name: string;
   knowledge: string;
@@ -115,6 +116,9 @@ export default function AssistantView() {
         </button>
       </header>
       <nav aria-label="Assistant sections">
+        <button aria-pressed={tab === "usage"} onClick={() => setTab("usage")}>
+          Token usage
+        </button>
         <button aria-pressed={tab === "inbox"} onClick={() => setTab("inbox")}>
           Conversations
         </button>
@@ -126,6 +130,7 @@ export default function AssistantView() {
         </button>
       </nav>
       <p role="status">{notice}</p>
+      {tab === "usage" && <AssistantUsage />}
       {settings && !settings.configured && (
         <p className="assistant-note">
           OpenClaw is not configured yet. Contact requests can still be saved.

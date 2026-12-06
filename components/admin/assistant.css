@@ -130,6 +130,32 @@
 .assistant-admin .danger {
   color: #aa3030;
 }
+.assistant-usage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 16px;
+}
+.assistant-usage-grid article {
+  padding: 20px;
+  border: 1px solid var(--theme-elevation-150, #dde0d9);
+  border-radius: 14px;
+}
+.assistant-usage-grid .assistant-token-total {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+.assistant-usage-grid dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+}
+.assistant-usage-grid dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
 @media (max-width: 700px) {
   .assistant-admin {
     padding: 20px 14px;

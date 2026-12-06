@@ -15,7 +15,7 @@ async function handle(request: Request) {
     return response("Please sign in to InMoment Admin.", 401);
   const url = new URL(request.url),
     part = url.pathname.replace("/api/assistant-admin/", "");
-  if (!/^(profiles|conversations|conversation\/[a-f0-9]{64})$/.test(part))
+  if (!/^(profiles|usage|conversations|conversation\/[a-f0-9]{64})$/.test(part))
     return response("Not found", 404);
   if (request.method !== "GET") {
     const expected =
