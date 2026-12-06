@@ -1,0 +1,152 @@
+.assistant-admin {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  color: var(--theme-text, #243c34);
+}
+.assistant-admin header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0;
+}
+.assistant-admin h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+.assistant-admin .eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+.assistant-admin button,
+.assistant-admin input,
+.assistant-admin select,
+.assistant-admin textarea {
+  font: inherit;
+  padding: 12px;
+  border: 1px solid var(--theme-elevation-200, #c8cdc7);
+  border-radius: 8px;
+  background: var(--theme-elevation-0, #fff);
+  color: inherit;
+  max-width: 100%;
+}
+.assistant-admin button {
+  cursor: pointer;
+  min-height: 44px;
+}
+.assistant-admin button:disabled {
+  opacity: 0.6;
+}
+.assistant-admin button[aria-pressed="true"] {
+  background: #244b3f;
+  color: white;
+}
+.assistant-admin nav,
+.assistant-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.assistant-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+.assistant-admin label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+}
+.assistant-admin .assistant-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.assistant-note,
+.assistant-contact {
+  padding: 16px;
+  border-radius: 10px;
+  background: var(--theme-elevation-50, #eef0e9);
+}
+.assistant-list {
+  display: grid;
+  gap: 10px;
+}
+.assistant-admin .assistant-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  width: 100%;
+}
+.assistant-row > span:first-child {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.assistant-row > span > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 850px;
+}
+.assistant-row small {
+  opacity: 0.8;
+}
+.assistant-detail {
+  max-width: 850px;
+  margin: 24px auto;
+}
+.assistant-detail textarea,
+.assistant-settings textarea {
+  width: 100%;
+}
+.assistant-message {
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid var(--theme-elevation-150, #dde0d9);
+  border-radius: 12px;
+}
+.assistant-message p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.assistant-message.user {
+  margin-left: 24px;
+}
+.assistant-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.assistant-settings form {
+  padding: 20px;
+  border: 1px solid var(--theme-elevation-150, #dde0d9);
+  border-radius: 14px;
+}
+.assistant-admin .danger {
+  color: #aa3030;
+}
+@media (max-width: 700px) {
+  .assistant-admin {
+    padding: 20px 14px;
+  }
+  .assistant-admin header {
+    align-items: start;
+    flex-direction: column;
+  }
+  .assistant-settings {
+    grid-template-columns: 1fr;
+  }
+  .assistant-filters > label {
+    flex: 1 1 100%;
+  }
+  .assistant-row > span > span {
+    max-width: 60vw;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

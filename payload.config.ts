@@ -11,6 +11,10 @@ const origin = process.env.NEXT_PUBLIC_SITE_URL || "http://127.0.0.1:3000";
 export default buildConfig({
   admin: {
     user: "users",
+    components: {
+      afterNavLinks: ["/components/admin/AssistantLink"],
+      views: { assistant: { Component: "/components/admin/AssistantAdmin", path: "/assistant", exact: true, meta: { title: "Chat & callbacks" } } },
+    },
     meta: { titleSuffix: " | InMoment Admin", robots: { index: false, follow: false } },
     importMap: { baseDir: resolve(/* turbopackIgnore: true */ process.cwd()) },
   },

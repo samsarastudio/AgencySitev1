@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
 import { Navigation } from "@/components/navigation";
@@ -54,6 +55,7 @@ export default function RootLayout({
             email: "hello@inmomentservices.com",
           }}
         />
+      <Script src="/assistant/widget.js" strategy="lazyOnload" />
       </body>
     </html>
   );
