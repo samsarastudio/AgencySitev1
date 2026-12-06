@@ -3,6 +3,12 @@ import { useEffect, useState } from "react";
 
 type Usage = {
   since: number;
+  dailyCaps?: {
+    date: string;
+    limits: { siteRequests: number; globalRequests: number; siteTokens: number; globalTokens: number };
+    total: { requests: number; tokens: number };
+    sites: Record<string, { requests: number; tokens: number }>;
+  };
   items: {
     brand: string;
     name: string;
@@ -72,6 +78,12 @@ export default function AssistantUsage() {
       <p role="status">{loading ? "Loading usage…" : error}</p>
       {!loading && !error && data && (
         <>
+          {data.dailyCaps && <div className="assistant-note">
+            <strong>Daily safety limits · {data.dailyCaps.date} (UTC)</strong>
+            <p>All services: {data.dailyCaps.total.requests} / {data.dailyCaps.limits.globalRequests} AI requests; {number(data.dailyCaps.total.tokens)} / {number(data.dailyCaps.limits.globalTokens)} token allowance used.</p>
+            <p>Each site: up to {data.dailyCaps.limits.siteRequests} AI requests and {number(data.dailyCaps.limits.siteTokens)} token allowance daily. Whichever limit is reached first pauses AI. Callback requests stay available.</p>
+            <p>Allowance includes a conservative reservation before each request, even if it fails or usage is unavailable. It is separate from reported tokens below. Limits reset at midnight UTC.</p>
+          </div>}
           <p>
             Tracking from {new Date(data.since).toLocaleString()}. Earlier
             requests cannot be counted retrospectively.
@@ -80,6 +92,7 @@ export default function AssistantUsage() {
             {data.items.map((row) => (
               <article key={row.brand}>
                 <h3>{row.name}</h3>
+                {data.dailyCaps && <p>Today’s allowance: {data.dailyCaps.sites[row.brand]?.requests || 0} / {data.dailyCaps.limits.siteRequests} requests · {number(data.dailyCaps.sites[row.brand]?.tokens || 0)} / {number(data.dailyCaps.limits.siteTokens)} tokens</p>}
                 <p className="assistant-token-total">
                   {row.requests > 0 && row.reported === 0
                     ? "Not reported"
