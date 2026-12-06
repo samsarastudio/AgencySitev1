@@ -21,6 +21,7 @@ type Lead = {
 };
 type Conversation = {
   id: string;
+  visitorName?: string;
   brand: string;
   status: string;
   notes: string;
@@ -196,7 +197,7 @@ export default function AssistantView() {
               <button onClick={() => setCurrent(null)}>← Results</button>
               <h2>
                 {settings?.profiles[current.brand]?.name} ·{" "}
-                {current.lead?.name || "Visitor"}
+                {current.lead?.name || current.visitorName || "Visitor"}
               </h2>
               {current.lead && (
                 <section className="assistant-contact">
@@ -313,7 +314,7 @@ export default function AssistantView() {
                     }
                   >
                     <span>
-                      <strong>{c.lead?.name || "Visitor"}</strong>
+                      <strong>{c.lead?.name || c.visitorName || "Visitor"}</strong>
                       <small>
                         {settings?.profiles[c.brand]?.name || c.brand} ·{" "}
                         {c.status} · {when(c.updated)}
