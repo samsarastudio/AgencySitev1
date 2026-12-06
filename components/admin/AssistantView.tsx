@@ -22,13 +22,14 @@ type Lead = {
 type Conversation = {
   id: string;
   visitorName?: string;
+  mode?: "human" | "ai";
   brand: string;
   status: string;
   notes: string;
   updated: number;
   lead: Lead | null;
   preview?: string;
-  messages?: { role: string; text: string; at: number }[];
+  messages?: { role: string; sender?: string; text: string; at: number }[];
 };
 type Settings = {
   profiles: Record<string, Profile>;
@@ -63,6 +64,37 @@ export default function AssistantView() {
     [notice, setNotice] = useState(""),
     [busy, setBusy] = useState(false),
     [tab, setTab] = useState("inbox");
+  const [reply, setReply] = useState(""), [replyId, setReplyId] = useState("");
+  useEffect(() => { setReply(""); setReplyId(crypto.randomUUID()); }, [current?.id]);
+  useEffect(() => {
+    if (!current || busy || tab !== "inbox") return;
+    const id = current.id;
+    let cancelled = false, fetching = false;
+    const timer = setInterval(async () => {
+      if (fetching || document.hidden) return;
+      fetching = true;
+      try {
+        const fresh = await api<Conversation>("conversation/" + id);
+        if (!cancelled) setCurrent(old => old?.id === id
+          ? { ...fresh, notes: old.notes, status: old.status } : old);
+      } catch { /* Keep drafts while a reply is in flight or the network reconnects. */ }
+      finally { fetching = false; }
+    }, 3000);
+    return () => { cancelled = true; clearInterval(timer); };
+  }, [current?.id, busy, tab]);
+  async function chatAction(action: "takeover" | "handback" | "reply") {
+    if (!current) return;
+    const id = current.id;
+    await run(async () => {
+      const fresh = await api<Conversation>("conversation/" + id, "POST", {
+        action, ...(action === "reply" ? { message: reply.trim(), requestId: replyId } : {}),
+      });
+      setCurrent(old => old?.id === id ? { ...fresh, notes: old.notes, status: old.status } : old);
+      if (action === "reply") { setReply(""); setReplyId(crypto.randomUUID()); }
+      setNotice(action === "reply" ? "Reply saved. The visitor sees it in their chat when open or when they return."
+        : action === "takeover" ? "Team mode enabled. AI replies are paused." : "AI replies resumed, subject to daily limits.");
+    });
+  }
   async function load(at = 0) {
     setBusy(true);
     try {
@@ -194,11 +226,17 @@ export default function AssistantView() {
           </form>
           {current ? (
             <article className="assistant-detail">
-              <button onClick={() => setCurrent(null)}>← Results</button>
+              <button disabled={busy} onClick={() => setCurrent(null)}>← Results</button>
               <h2>
                 {settings?.profiles[current.brand]?.name} ·{" "}
                 {current.lead?.name || current.visitorName || "Visitor"}
               </h2>
+              <div className="assistant-actions">
+                <strong>{current.mode === "human" ? "Team is handling this chat" : "AI assistant is handling this chat"}</strong>
+                <button disabled={busy} onClick={() => chatAction(current.mode === "human" ? "handback" : "takeover")}>
+                  {current.mode === "human" ? "Hand back to AI" : "Take over chat"}
+                </button>
+              </div>
               {current.lead && (
                 <section className="assistant-contact">
                   <h3>
@@ -224,13 +262,22 @@ export default function AssistantView() {
                 {current.messages?.map((m, i) => (
                   <section className={"assistant-message " + m.role} key={i}>
                     <strong>
-                      {m.role === "user" ? "Visitor" : "AI assistant"}
+                      {m.role === "user" ? "Visitor" : m.sender === "team" ? "Team" : "AI assistant"}
                     </strong>
                     <p>{m.text}</p>
                     <small>{when(m.at)}</small>
                   </section>
                 ))}
               </div>
+              {current.mode === "human" && <form onSubmit={e => { e.preventDefault(); chatAction("reply"); }}>
+                <label>Reply to visitor
+                  <textarea rows={3} required maxLength={3000} disabled={busy} value={reply}
+                    onChange={e => { setReply(e.target.value); setReplyId(crypto.randomUUID()); }}
+                    placeholder="Write a reply from the InMoment team…" />
+                </label>
+                <p>Replies appear in this website chat. No email notification is sent. Team replies do not use AI tokens.</p>
+                <button disabled={busy || !reply.trim()}>Send reply</button>
+              </form>}
               <label>
                 Follow-up status
                 <select
@@ -317,7 +364,7 @@ export default function AssistantView() {
                       <strong>{c.lead?.name || c.visitorName || "Visitor"}</strong>
                       <small>
                         {settings?.profiles[c.brand]?.name || c.brand} ·{" "}
-                        {c.status} · {when(c.updated)}
+                        {c.status}{c.mode === "human" ? " · Team mode" : ""} · {when(c.updated)}
                       </small>
                       <span>
                         {c.lead
