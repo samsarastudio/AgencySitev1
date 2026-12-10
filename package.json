@@ -7,7 +7,7 @@
     "build": "payload generate:importmap && next build",
     "start": "next start --hostname 127.0.0.1",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/inquiry.test.ts tests/submission.test.ts tests/cms.test.ts",
+    "test": "tsx --test tests/inquiry.test.ts tests/submission.test.ts tests/cms.test.ts tests/assistant-entry.test.ts",
     "build:preview": "node scripts/build-preview.mjs",
     "format": "prettier --write app components content lib tests next.config.ts tsconfig.json",
     "admin:setup": "tsx scripts/cms-setup.ts",

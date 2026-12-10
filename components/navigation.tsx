@@ -7,8 +7,6 @@ const links = [
   ["Work", "/work"],
   ["Services", "/services"],
   ["Photo Experiences", "/photo-experiences"],
-  ["Insights", "/insights"],
-  ["About", "/about"],
 ];
 export function Navigation() {
   const [open, setOpen] = useState(false);

@@ -142,111 +142,7 @@ export function InquiryForm({ photo = false }: { photo?: boolean }) {
       </div>
       <div className="form-grid">
         {field("name", "Your name", "text", true)}
-        {field("email", photo ? "Email" : "Work email", "email", true)}
-        {field("company", "Company / organisation")}
-        <label className="field" htmlFor="type">
-          {photo ? "Event type" : "What are you planning?"}
-          <select id="type" name="type" defaultValue="">
-            <option value="">Select an option</option>
-            {(photo
-              ? [
-                  "Wedding",
-                  "Corporate event",
-                  "Birthday",
-                  "Graduation",
-                  "Anniversary",
-                  "Other",
-                ]
-              : [
-                  "AI photobooth",
-                  "Photo experience",
-                  "Connected event experience",
-                  "Interactive installation",
-                  "Custom event software",
-                  "Technical prototype",
-                  "Other",
-                ]
-            ).map((o) => (
-              <option key={o}>{o}</option>
-            ))}
-          </select>
-        </label>
-        {field("date", "Event / desired launch date", "date")}
-        <label className="field" htmlFor="location">
-          Event location
-          <input
-            id="location"
-            name="location"
-            value={selection.location}
-            maxLength={200}
-            onChange={(e) =>
-              setSelection((s) => ({ ...s, location: e.target.value }))
-            }
-          />
-        </label>
-        {field("audience", "About how many guests?")}
-        <label className="field" htmlFor="budget">
-          Budget range (optional)
-          <select id="budget" name="budget">
-            <option value="">Prefer to discuss</option>
-            {[
-              "Under $5,000 CAD",
-              "$5,000–$15,000 CAD",
-              "$15,000–$30,000 CAD",
-              "$30,000–$60,000 CAD",
-              "$60,000+ CAD",
-            ].map((o) => (
-              <option key={o}>{o}</option>
-            ))}
-          </select>
-        </label>
-        {photo && (
-          <>
-            <label className="field" htmlFor="package">
-              Package
-              <select
-                name="package"
-                id="package"
-                value={selection.package}
-                onChange={(e) =>
-                  setSelection((s) => ({ ...s, package: e.target.value }))
-                }
-              >
-                <option value="">Recommend a package</option>
-                {["Essential", "Premium", "Signature"].map((o) => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
-            </label>
-            <label className="field" htmlFor="service">
-              Photo service
-              <select
-                name="service"
-                id="service"
-                value={selection.service}
-                onChange={(e) =>
-                  setSelection((s) => ({ ...s, service: e.target.value }))
-                }
-              >
-                <option value="">Recommend a format</option>
-                {["Magnets", "Stickers", "Both"].map((o) => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
-            </label>
-            <label className="field full" htmlFor="colour">
-              Magnet colour
-              <select id="colour" name="colour">
-                <option value="">Not sure yet</option>
-                {["Blush pink", "Cream", "Mint", "Baby blue", "Mixed"].map(
-                  (o) => (
-                    <option key={o}>{o}</option>
-                  ),
-                )}
-              </select>
-            </label>
-          </>
-        )}
+        {field("email", "Email", "email", true)}
         <div className="field full">
           <label htmlFor="message">
             {photo
@@ -255,7 +151,7 @@ export function InquiryForm({ photo = false }: { photo?: boolean }) {
             *
           </label>
           <span className="form-note" id="message-hint">
-            A sentence or two is enough (at least 20 characters).
+            A sentence or two about your idea and event is enough.
           </span>
           <textarea
             id="message"
@@ -275,6 +171,121 @@ export function InquiryForm({ photo = false }: { photo?: boolean }) {
           )}
         </div>
       </div>
+      <details className="inquiry-details">
+        <summary>
+          Add event details <span>(optional)</span>
+        </summary>
+        <p className="form-note">
+          Already know the date, venue or budget? Add what you know. You can
+          send your inquiry without these details.
+        </p>
+        <div className="form-grid">
+          {field("company", "Company / organisation")}
+          <label className="field" htmlFor="type">
+            {photo ? "Event type" : "What are you planning?"}
+            <select id="type" name="type" defaultValue="">
+              <option value="">Select an option</option>
+              {(photo
+                ? [
+                    "Wedding",
+                    "Corporate event",
+                    "Birthday",
+                    "Graduation",
+                    "Anniversary",
+                    "Other",
+                  ]
+                : [
+                    "AI photobooth",
+                    "Photo experience",
+                    "Connected event experience",
+                    "Interactive installation",
+                    "Custom event software",
+                    "Technical prototype",
+                    "Other",
+                  ]
+              ).map((o) => (
+                <option key={o}>{o}</option>
+              ))}
+            </select>
+          </label>
+          {field("date", "Event / desired launch date", "date")}
+          <label className="field" htmlFor="location">
+            Event location
+            <input
+              id="location"
+              name="location"
+              value={selection.location}
+              maxLength={200}
+              onChange={(e) =>
+                setSelection((s) => ({ ...s, location: e.target.value }))
+              }
+            />
+          </label>
+          {field("audience", "About how many guests?")}
+          <label className="field" htmlFor="budget">
+            Budget range (optional)
+            <select id="budget" name="budget">
+              <option value="">Prefer to discuss</option>
+              {[
+                "Under $5,000 CAD",
+                "$5,000–$15,000 CAD",
+                "$15,000–$30,000 CAD",
+                "$30,000–$60,000 CAD",
+                "$60,000+ CAD",
+              ].map((o) => (
+                <option key={o}>{o}</option>
+              ))}
+            </select>
+          </label>
+          {photo && (
+            <>
+              <label className="field" htmlFor="package">
+                Package
+                <select
+                  name="package"
+                  id="package"
+                  value={selection.package}
+                  onChange={(e) =>
+                    setSelection((s) => ({ ...s, package: e.target.value }))
+                  }
+                >
+                  <option value="">Recommend a package</option>
+                  {["Essential", "Premium", "Signature"].map((o) => (
+                    <option key={o}>{o}</option>
+                  ))}
+                </select>
+              </label>
+              <label className="field" htmlFor="service">
+                Photo service
+                <select
+                  name="service"
+                  id="service"
+                  value={selection.service}
+                  onChange={(e) =>
+                    setSelection((s) => ({ ...s, service: e.target.value }))
+                  }
+                >
+                  <option value="">Recommend a format</option>
+                  {["Magnets", "Stickers", "Both"].map((o) => (
+                    <option key={o}>{o}</option>
+                  ))}
+                </select>
+              </label>
+              <label className="field full" htmlFor="colour">
+                Magnet colour
+                <select id="colour" name="colour">
+                  <option value="">Not sure yet</option>
+                  {["Blush pink", "Cream", "Mint", "Baby blue", "Mixed"].map(
+                    (o) => (
+                      <option key={o}>{o}</option>
+                    ),
+                  )}
+                </select>
+              </label>
+            </>
+          )}
+        </div>
+      </details>
       <label className="check-field">
         <input
           name="consent"

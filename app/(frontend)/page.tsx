@@ -1,5 +1,3 @@
-import { publicPosts } from "@/lib/blog-store";
-import { connection } from "next/server";
 import Image from "next/image";
 import Link from "next/link";
 import { Button, SectionHead, WorkCard, Cta, Arrow } from "@/components/ui";
@@ -7,37 +5,72 @@ import { Signal } from "@/components/signal";
 import { publishedStudies } from "@/content/work";
 import { meta } from "@/lib/seo";
 export const metadata = meta(
-  "Can this even be done? Your technical experience partner.",
+  "AI photobooths & interactive event experiences",
   "AI photobooths, custom photo experiences, connected event journeys and interactive technology for brands, agencies and event producers.",
   "/",
 );
-export default async function Home() {
-  if (process.env.SITE_EXPORT !== "1") await connection();
-  const posts = (await publicPosts()).slice(0, 3);
+export default function Home() {
   return (
     <>
       <section className="home-hero wrap">
         <div className="hero-topline">
           <p className="eyebrow">
-            THE HARD PART IS OUR KIND OF PART.
+            AI PHOTOBOOTHS / INTERACTIVE EVENT EXPERIENCES
           </p>
-          <span className="hero-note">Ideas. Software. Hardware. Experience.</span>
+          <span className="hero-note">FOR BRANDS, AGENCIES & CELEBRATIONS</span>
         </div>
         <h1>
-          Can this even<br />be <em>done?</em>
+          Their photo.
+          <br />
+          Your <em>brand experience.</em>
         </h1>
         <div className="hero-bottom">
           <p>
-            That’s a good place to start. Tell us the idea, even if you haven’t worked out how it would run. We’ll help you test the tricky parts and find a practical way to build it.
+            We build AI photobooths, live photo walls and interactive
+            installations around your event. Guests take part, make something
+            personal, and leave with a photo to share or keep.
           </p>
           <div className="button-row">
             <Button href="/contact" event="start_project">
-              Tell us your idea
+              Plan your experience
             </Button>
             <Link className="text-link" href="#selected-work">
-              Explore the work <span aria-hidden="true">↓</span>
+              See what we build <span aria-hidden="true">↓</span>
             </Link>
           </div>
+        </div>
+        <p className="hero-reassurance">
+          A rough idea is enough. No account needed. Custom projects are quoted
+          to your brief.
+        </p>
+        <div className="experience-paths" aria-label="Find your experience">
+          <Link href="/work/ai-portrait-experience">
+            <span className="eyebrow">01 / BRANDED PHOTOS</span>
+            <h2>
+              Put guests in your world. <Arrow />
+            </h2>
+            <p>AI portraits, custom backdrops and photos to share or print.</p>
+          </Link>
+          <Link href="/services">
+            <span className="eyebrow">02 / CUSTOM TECHNOLOGY</span>
+            <h2>
+              Make your idea interactive. <Arrow />
+            </h2>
+            <p>
+              Photo walls, responsive installations and connected event
+              software.
+            </p>
+          </Link>
+          <Link href="/photo-experiences">
+            <span className="eyebrow">03 / CELEBRATIONS</span>
+            <h2>
+              Give them a keepsake. <Arrow />
+            </h2>
+            <p>
+              FrameFlix booths, instant prints and photo magnets for local
+              events.
+            </p>
+          </Link>
         </div>
         <div className="hero-visual hero-illustration">
           <Image
@@ -63,9 +96,7 @@ export default async function Home() {
           >
             <Arrow />
           </Link>
-          <span className="media-caption">
-            The InMoment photo experience
-          </span>
+          <span className="media-caption">The InMoment photo experience</span>
         </div>
       </section>
       <div className="wrap">
@@ -79,9 +110,10 @@ export default async function Home() {
           link="View all experiences"
         />
         <p className="section-intro">
-          From custom photo experiences to interactive installations, we connect software and hardware around your idea. Individual selfies become one shared
-          picture. A screen opens onto another world. Here’s how those ideas
-          come together.
+          From custom photo experiences to interactive installations, we connect
+          software and hardware around your idea. Individual selfies become one
+          shared picture. A screen opens onto another world. Here’s how those
+          ideas come together.
         </p>
         <div className="work-grid">
           {[
@@ -171,7 +203,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
-      
+
       <section className="section wrap">
         <SectionHead
           label="03 / HOW WE GET THERE"
@@ -221,21 +253,56 @@ export default async function Home() {
           Working together <Arrow />
         </Link>
       </section>
-      <section className="section wrap">
-        <SectionHead
-          label="04 / FIELD NOTES"
-          title="Things worth figuring out before event day."
-          href="/insights"
-          link="All insights"
-        />
-        <div className="article-teasers">
-          {posts.map(({ title, slug, category: cat }) => (
-            <Link href={`/insights/${slug}`} key={slug}>
-              <span className="eyebrow">{cat}</span>
-              <h3>{title}</h3>
-              <Arrow />
-            </Link>
-          ))}
+      <section className="section wrap planning-answers">
+        <div>
+          <p className="eyebrow">THE HARD PART IS OUR KIND OF PART.</p>
+          <h2>
+            “Can this even
+            <br />
+            be <em>done?</em>”
+          </h2>
+          <p>
+            That’s a good place to start. Bring the idea. We’ll help you work
+            through the technology and find a practical way to build it.
+          </p>
+          <Button href="/contact" event="start_project">
+            Talk through your idea
+          </Button>
+        </div>
+        <div className="planning-faq">
+          <details open>
+            <summary>What will it cost?</summary>
+            <p>
+              Custom experiences are quoted around the creative work, equipment,
+              venue and support needed. Share your idea and event details so we
+              can scope it with you. For local photo booths,{" "}
+              <Link href="/packages">explore FrameFlix packages</Link>.
+            </p>
+          </details>
+          <details>
+            <summary>What can be included?</summary>
+            <p>
+              Experience design, branded photo treatments, software, connected
+              equipment, digital delivery and print workflows. We agree the
+              deliverables and event support in your proposal.
+            </p>
+          </details>
+          <details>
+            <summary>What happens after I get in touch?</summary>
+            <p>
+              We review your idea, clarify the event and technical needs, then
+              work through the scope and quote with you. You don’t need a
+              finished brief to start.
+            </p>
+          </details>
+          <details>
+            <summary>Where do you work?</summary>
+            <p>
+              FrameFlix serves Kitchener, Waterloo, Cambridge and Guelph. For
+              custom technology or an event elsewhere, tell us the location and
+              we’ll confirm what’s possible.
+            </p>
+          </details>
         </div>
       </section>
       <div className="wrap">

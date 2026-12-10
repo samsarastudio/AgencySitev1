@@ -37,7 +37,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${space.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${space.variable}`}>
       <body>
         <a className="skip-link" href="#main">
           Skip to content

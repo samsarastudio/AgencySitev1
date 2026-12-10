@@ -20,11 +20,11 @@ export default function Contact() {
       />
       <section className="wrap contact-layout">
         <aside>
-          <h2>Start with the moment.</h2>
+          <h2>What happens next?</h2>
           <p>
-            Who’s coming, what would you like them to do, and when is the event?
-            Start there. You don’t need all the technical answers to get in
-            touch.
+            We review your idea, clarify what the experience needs, and work
+            through the scope and quote with you. A rough idea is enough; no
+            account or finished brief is needed.
           </p>
           <p>
             <a

@@ -89,6 +89,14 @@ async function handle(request: Request) {
       const v = response.headers.get(h);
       if (v) headers.set(h, v);
     }
+    // The marketing site keeps chat available without interrupting the first visit.
+    if (part === "config" && response.ok) {
+      const config = await response.json();
+      return Response.json(
+        { ...config, autoOpen: false },
+        { status: response.status, headers },
+      );
+    }
     return new Response(await response.arrayBuffer(), {
       status: response.status,
       headers,
